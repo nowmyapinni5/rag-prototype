@@ -1,0 +1,15 @@
+RAG Prompt:
+
+Context:
+Retrieval-Augmented Generation (RAG) combines information retrieval with language generation.
+Embeddings convert text into numerical vectors that capture semantic meaning.
+
+Question:
+What is RAG?
+
+Answer using the context above.
+
+LLM Response:
+
+RAG (Retrieval-Augmented Generation) combines information retrieval with language generation.
+It retrieves relevant context and uses it to produce more accurate responses.

@@ -1,0 +1,9 @@
+OpenAI develops artificial intelligence technologies.
+
+Retrieval-Augmented Generation (RAG) combines information retrieval with language generation.
+
+FAISS is an open-source vector database developed by Meta for similarity search.
+
+Embeddings convert text into numerical vectors that capture semantic meaning.
+
+Large Language Models can use retrieved context to generate more accurate answers.
